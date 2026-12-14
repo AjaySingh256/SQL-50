@@ -20,6 +20,7 @@ A collection of 50 important SQL problems designed to strengthen SQL fundamental
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/AjaySingh256/SQL-50/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1084-sales-analysis-iii](https://github.com/AjaySingh256/SQL-50/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1179-reformat-department-table](https://github.com/AjaySingh256/SQL-50/tree/main/1179-reformat-department-table/) | Easy |
+| [1393-capital-gainloss](https://github.com/AjaySingh256/SQL-50/tree/main/1393-capital-gainloss/) | Medium |
 | [1407-top-travellers](https://github.com/AjaySingh256/SQL-50/tree/main/1407-top-travellers/) | Easy |
 | [1587-bank-account-summary-ii](https://github.com/AjaySingh256/SQL-50/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/AjaySingh256/SQL-50/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
